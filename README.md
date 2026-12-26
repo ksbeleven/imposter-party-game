@@ -2,7 +2,7 @@
 
 A pass-the-phone social deduction game for 3 to 10 players. Everyone sees a secret word except the Imposter. Give clues, discuss, and vote them out.
 
-**Play:** https://karansinghbisht011.github.io/imposter-party-game/
+**Play:** https://ksbeleven.github.io/imposter-party-game/
 
 Made for phones, also works in a desktop browser. No accounts, no tracking; settings and scores stay on your device. An internet connection is needed to load the page.
 

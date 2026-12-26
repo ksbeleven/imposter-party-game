@@ -69,4 +69,5 @@ Code: MIT. Words adapted from pq-words (MIT, Pandaqi), imposter-game (MIT, Matti
 | 2026-12-26 | No PWA | User choice; keep it a plain web page |
 | 2026-12-26 | Public repo `imposter-party-game`, hosted on GitHub Pages | User choice |
 | 2026-12-26 | Code licence MIT; ES modules, so the game is served (local server or Pages), not opened from a file | Agreed at Phase 0 |
+| 2026-12-26 | Repo moved to the `ksbeleven` organisation | Keeps the personal username out of the site link; one repo, no copy to sync |
 | 2026-12-26 | Back from results goes to setup; quitting a round mid-way gives no points | Natural Back behaviour; a half-played round has no result |
