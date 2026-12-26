@@ -1,0 +1,13 @@
+{
+  "name": "imposter-party-game",
+  "version": "1.0.0",
+  "description": "Pass-the-phone social deduction party game. Static site, no dependencies.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8000"
+  }
+}

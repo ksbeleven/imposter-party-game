@@ -1,0 +1,45 @@
+/* WORD CATALOGUE: data only. Rules for adding words are in docs/IMPLEMENTATION.md (word bank invariants) and are checked by tests/words.test.js.
+   25 words per level in each category, plus Expert. To add your own, add them to any list below.
+   - Only use words most players know (Expert is the exception). Anyone who doesn't know the word becomes a second imposter by accident.
+   - Within a level, keep each word in one category only, so Mixed shows the right one.
+   Words and levels adapted from pq-words (MIT, (c) 2023 Pandaqi, github.com/Pandaqi/pq-words),
+   imposter-game (MIT, (c) 2026 Mattias Geniar, github.com/mattiasgeniar/imposter-game) and
+   corpora (CC0, github.com/dariusk/corpora), plus hand-picked additions. Expert is the original list's hardest words. */
+export const BANK={
+"Food & Drinks":{
+ Easy:["Pizza","Burger","Ice Cream","Coffee","Chocolate","Popcorn","Pancake","Sandwich","Watermelon","French Fries","Milkshake","Dosa","Biryani","Samosa","Noodles","Cookie","Donut","Omelette","Banana","Mango","Lemonade","Cheese","Soup","Birthday Cake","Chai"],
+ Medium:["Sushi","Taco","Pasta","Lasagna","Nachos","Burrito","Waffle","Brownie","Cheesecake","Croissant","Garlic Bread","Spring Roll","Momos","Paneer Tikka","Pani Puri","Gulab Jamun","Butter Chicken","Avocado","Coconut Water","Peanut Butter","Ketchup","Jalebi","Hot Chocolate","Cotton Candy","Mushroom"],
+ Hard:["Kimchi","Tiramisu","Falafel","Sourdough","Matcha","Fondue","Ratatouille","Baklava","Kombucha","Hummus","Guacamole","Tofu","Ramen","Pesto","Mozzarella","Risotto","Wasabi","Caviar","Saffron","Cardamom","Baguette","Pomegranate","Champagne","Espresso","Cinnamon"],
+ Expert:["Gnocchi","Mochi","Paella","Shakshuka","Molecular Gastronomy","Pavlova","Escargot","Tempeh","Amuse-bouche","Bottarga","Consommé","Dukkah","Cassoulet"]},
+"Movies & TV":{
+ Easy:["Titanic","Friends","Harry Potter","Batman","The Lion King","Avengers","Frozen","Shrek","Spider-Man","Star Wars","Toy Story","Finding Nemo","Jurassic Park","Home Alone","The Jungle Book","Aladdin","Minions","Kung Fu Panda","Avatar","Barbie","Mr. Bean","Tom and Jerry","Superman","3 Idiots","Baahubali"],
+ Medium:["Stranger Things","Breaking Bad","The Office","Inception","Game of Thrones","Squid Game","Money Heist","Sherlock","The Simpsons","The Big Bang Theory","Iron Man","Joker","Oppenheimer","The Matrix","The Lord of the Rings","Pirates of the Caribbean","James Bond","Mission: Impossible","Fast & Furious","Lagaan","Twilight","Forrest Gump","Sholay","Dangal","RRR"],
+ Hard:["Interstellar","The Godfather","Parasite","The Prestige","Succession","Memento","The Dark Knight","The Shawshank Redemption","Fight Club","Pulp Fiction","Gladiator","The Wolf of Wall Street","Catch Me If You Can","The Social Network","The Truman Show","Shutter Island","La La Land","Dune","Peaky Blinders","Black Mirror","Narcos","Chernobyl","The Hunger Games","Gangs of Wasseypur","Sacred Games"],
+ Expert:["Whiplash","Severance","Mulholland Drive","Stalker","The Wire","Synecdoche New York","The Seventh Seal","Twin Peaks","Primer"]},
+"Geography":{
+ Easy:["Paris","Tokyo","Mount Everest","India","London","Amazon River","Dubai","New York","Sahara Desert","Eiffel Tower","Taj Mahal","Statue of Liberty","Great Wall of China","Niagara Falls","Himalayas","Antarctica","North Pole","Pacific Ocean","Australia","China","Egypt","Brazil","Switzerland","Singapore","Goa"],
+ Medium:["Machu Picchu","Ladakh","Venice","Istanbul","Bangkok","Bali","Maldives","Las Vegas","Hollywood","Grand Canyon","Colosseum","Kerala","Jaipur","Sri Lanka","Iceland","Hawaii","Mount Fuji","Dead Sea","Burj Khalifa","Leaning Tower of Pisa","River Ganges","Amsterdam","Hong Kong","Great Barrier Reef","Bermuda Triangle"],
+ Hard:["Patagonia","Bhutan","Cappadocia","Transylvania","Madagascar","Greenland","Stonehenge","Petra","Santorini","Angkor Wat","Hampi","Rann of Kutch","Sundarbans","Siberia","Mongolia","Morocco","Suez Canal","Panama Canal","Galápagos Islands","Mariana Trench","Vatican City","Easter Island","Mount Kilimanjaro","Pompeii","Alcatraz"],
+ Expert:["Krakatoa","Svalbard","Lake Baikal","Socotra","Oymyakon","Danakil Depression","Llano Estacado","Wakhan Corridor","Kerguelen Islands"]},
+"Sports":{
+ Easy:["Cricket","Football","Tennis","Basketball","Olympics","Swimming","Badminton","Formula 1","Hockey","Volleyball","Table Tennis","Chess","Carrom","Cycling","Boxing","World Cup","IPL","Kabaddi","Karate","Yoga","Baseball","Golf","Marathon","Skateboarding","Goalkeeper"],
+ Medium:["Snooker","Rugby","Wrestling","Surfing","Skiing","Darts","Archery","Gymnastics","Rowing","Weightlifting","Ice Hockey","Ice Skating","Horse Racing","Kho Kho","Long Jump","Relay Race","Javelin Throw","Tug of War","Rock Climbing","Scuba Diving","Wimbledon","Penalty Shootout","Red Card","Hat-trick","Judo"],
+ Hard:["Fencing","Polo","Curling","Decathlon","Squash","Handball","Kickboxing","Taekwondo","Triathlon","Water Polo","Pole Vault","Hurdles","Shot Put","Sumo Wrestling","Bobsleigh","Synchronised Swimming","Parkour","Kayaking","Pickleball","Offside","Super Over","Grand Slam","Pit Stop","Photo Finish","The Ashes"],
+ Expert:["Biathlon","Sepak Takraw","Skeleton","Bandy","Buzkashi","Pelota","Orienteering","Pankration","Teqball","Bossaball"]},
+"Music":{
+ Easy:["Guitar","Piano","Rock Music","Taylor Swift","Drums","Jazz","Violin","Karaoke","Flute","Trumpet","Tabla","Microphone","Headphones","Concert","DJ","Rap","Pop Music","Lullaby","National Anthem","Michael Jackson","The Beatles","Justin Bieber","BTS","A. R. Rahman","Arijit Singh"],
+ Medium:["Saxophone","Sitar","Harmonium","Ukulele","Harmonica","Cello","Harp","Accordion","Xylophone","Orchestra","Opera","Choir","Reggae","Country Music","Heavy Metal","Disco","Boy Band","Remix","Vinyl Record","Music Video","Coldplay","Eminem","Lata Mangeshkar","Bhangra","Antakshari"],
+ Hard:["Synthesizer","Flamenco","Bagpipes","Tambourine","Metronome","Symphony","Falsetto","Beatboxing","Auto-Tune","A Cappella","Duet","Encore","Mashup","Soundtrack","One-Hit Wonder","Dubstep","Techno","Qawwali","Ghazal","Carnatic Music","Mozart","Beethoven","Woodstock","Pink Floyd","Bohemian Rhapsody"],
+ Expert:["Progressive Rock","Dream Theater","Fugue","Bluegrass","Bossa Nova","Polyrhythm","Microtonal Music","Serialism","Shoegaze","Twelve-tone Technique","Atonality","Prepared Piano","Math Rock","Dhrupad"]},
+"General Knowledge":{
+ Easy:["Rainbow","Volcano","Penguin","Dinosaur","Compass","Telescope","Pyramids","Elephant","Shark","Butterfly","Moon","Astronaut","Rocket","Earthquake","Thunderstorm","Umbrella","Magnet","Skeleton","Passport","Traffic Light","Pirate","Ghost","Santa Claus","Mahatma Gandhi","Albert Einstein"],
+ Medium:["Black Hole","Hibernation","Morse Code","Solar Eclipse","Gravity","DNA","Fingerprint","Tsunami","Tornado","Quicksand","Fossil","Mummy","Chameleon","Octopus","Iceberg","Submarine","Parachute","Microscope","Vaccine","Time Zone","Leap Year","Nobel Prize","Sign Language","Mona Lisa","Lighthouse"],
+ Hard:["Photosynthesis","Northern Lights","Samurai","Evolution","Camouflage","Meteor Shower","Supernova","Equator","Democracy","Inflation","Placebo","Déjà Vu","Optical Illusion","Butterfly Effect","Trojan Horse","Renaissance","Cold War","Periodic Table","Greenhouse Effect","Hieroglyphics","Lie Detector","Jet Lag","Coral Reef","Karma","Amnesia"],
+ Expert:["Antimatter","Mitosis","Panspermia","Fibonacci Sequence","Heisenberg Uncertainty","Gödel's Incompleteness","Cryovolcano","Chandrasekhar Limit","Nash Equilibrium"]},
+"Technology":{
+ Easy:["Smartphone","Laptop","Wi-Fi","Bluetooth","Drone","Robot","Camera","Email","Password","Keyboard","Printer","Calculator","Television","Charger","Power Bank","Smartwatch","Selfie","Emoji","YouTube","WhatsApp","Instagram","Google Maps","Netflix","Video Call","Microwave"],
+ Medium:["GPS","Virtual Reality","QR Code","ChatGPT","Hashtag","Podcast","Screenshot","Webcam","Touchscreen","Face Unlock","Airplane Mode","Dark Mode","Autocorrect","Spam Email","Hacker","Pen Drive","3D Printer","Satellite","Barcode","Solar Panel","Electric Car","PlayStation","Alexa","Wikipedia","UPI"],
+ Hard:["Blockchain","Cloud Computing","Quantum Computer","Bitcoin","Algorithm","Machine Learning","Deepfake","Captcha","Firewall","Phishing","Operating System","Encryption","Open Source","Bandwidth","Augmented Reality","Metaverse","Self-Driving Car","Microchip","Dark Web","Computer Virus","Incognito Mode","Motherboard","Hologram","Clickbait","Binary Code"],
+ Expert:["Neural Network","LiDAR","API","Compiler","Edge Computing","Homomorphic Encryption","Zero Knowledge Proof","Backpropagation","Neuromorphic Computing","Sharding","Photonic Chip","Differential Privacy","Paxos"]}};
+export const CATEGORIES=[["Food & Drinks","🍕"],["Movies & TV","🎬"],["Geography","🌍"],["Sports","⚽"],["Music","🎵"],["General Knowledge","🧠"],["Technology","💻"],["Mixed","🎲"]];
+export const LEVELS=[["Easy","🟢","Familiar, everyday words. Great for warming up."],["Medium","🟡","Still well known, but good clues take more thought."],["Hard","🔴","Words you'll recognise but will find tricky to describe."],["Expert","🟣","Obscure words and trivia. Not everyone will know them."]];

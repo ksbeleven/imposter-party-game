@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#11131b">
+<title>Imposter — Party Game</title>
+<link rel="stylesheet" href="css/styles.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body><main>
+<header><div><div class="eyebrow">THE SOCIAL DEDUCTION GAME</div><h1>IMPOSTER<span class="dot">.</span></h1></div><span class="pill" id="roundLabel">Round 1</span></header>
+<div class="progress" id="progress"><span class="on"></span><span></span><span></span><span></span></div>
+
+<section id="setup">
+<div class="card row hidden mb-17" id="soFar"><div><b id="soFarTitle"></b><p class="muted small" id="soFarText"></p></div><button class="secondary small-btn" id="resetScores">Reset scores</button></div>
+<h2>Set up your round</h2><p class="muted">Choose your settings, then pass the phone around.</p>
+<div class="card mt-14"><b>01 · Category</b><div class="grid mt-12" id="cats" role="group" aria-label="Category"></div></div>
+<div class="card mt-12"><b>02 · Difficulty</b><div class="grid four mt-12" id="diffs" role="group" aria-label="Difficulty"></div><p class="muted small mt-10" id="diffDesc"></p></div>
+<div class="card mt-12"><b>03 · Players</b><div class="grid four mt-12" id="counts" role="group" aria-label="Number of players"></div>
+<div id="twoImposters" class="hidden mt-14"><div class="row"><span>Imposters</span><div class="row gap-8" id="imposters" role="group" aria-label="Number of Imposters"></div></div><p class="muted small" id="imposterNote"></p></div>
+<details class="mt-15"><summary id="namesLabel"></summary><div id="names"></div></details></div>
+<div class="card mt-12"><b>04 · Discussion timer</b><div class="grid four mt-12" id="timers" role="group" aria-label="Discussion timer"></div></div>
+<div class="card mt-12"><b>05 · Show category as hint for Imposter</b><div class="grid mt-12" id="hints" role="group" aria-label="Show category as hint for Imposter"></div><p class="muted small mt-10" id="hintNote"></p></div>
+<div class="card mt-12"><b>Game rules</b>
+<div class="row mt-12"><span class="muted">Imposters</span><b id="ruleCount"></b></div>
+<div class="row mt-8"><span class="muted">Imposter sees</span><b id="ruleSees"></b></div>
+<div class="row mt-8"><span class="muted" id="ruleWinLabel"></span><b id="ruleWin"></b></div>
+<div class="row mt-8"><span class="muted">If caught</span><b>One guess to steal the win</b></div>
+<div class="row mt-8"><span class="muted">Points</span><b>Civilian 1 · Imposter 2</b></div></div>
+<button class="primary mt-14" id="start"></button>
+</section>
+
+<section id="reveal" class="hidden"><div class="step">PRIVATE ROLE REVEAL</div><h2 class="mt-8">Pass the phone</h2><p class="muted">Only the named player should look. Keep your role secret!</p>
+<div class="card center my-12 tight"><div class="muted eyebrow">PLAYER UP NEXT</div><div class="big my-4 wrap" id="revealName">Player 1</div><span class="muted" id="revealIndex">1 of 6</span></div>
+<div class="reveal" id="roleCard"></div>
+<button class="primary mt-14" id="showRole">TAP TO REVEAL MY ROLE</button><button class="primary hidden mt-14" id="nextPlayer">HIDE & PASS TO NEXT PLAYER →</button></section>
+
+<section id="discussion" class="hidden"><div class="step">THE DISCUSSION</div><h2 class="mt-8" id="talkTitle"></h2><p class="muted">Everyone has seen their role. Give clues, listen carefully and discuss!</p>
+<div class="card center my-12"><div class="icon">🗣️</div><h2 class="wrap" id="firstSpeaker"></h2><p class="muted" id="talkText"></p></div>
+<div class="card center mb-12" id="timerCard"><div class="clock" id="clock" role="timer"></div><p class="muted" id="clockNote" aria-live="polite"></p><div class="grid mt-10"><button class="secondary" id="pause"></button><button class="secondary" id="addMinute">+1 minute</button></div></div>
+<button class="primary" id="goVote">PROCEED TO VOTING →</button>
+<div class="card mt-12"><b>Discussion rules</b><p class="muted">• Each player gives one clue.<br>• Don't say the actual word.<br>• Debate who seems suspicious.<br>• Agree on one person to eliminate.</p></div></section>
+
+<section id="voting" class="hidden"><div class="step">THE FINAL VOTE</div><h2 class="mt-8" id="voteTitle"></h2><p class="muted" id="voteText"></p><div class="card mt-14"><b>Select the eliminated player</b><div class="mt-8" id="voteOptions"></div></div><button class="primary mt-14" id="submitVote" disabled>CONFIRM ELIMINATION →</button><button class="secondary mt-9" id="back">← Back to discussion</button></section>
+
+<section id="guess" class="hidden"><div class="step">CAUGHT!</div><h2 class="mt-8 wrap" id="guessTitle"></h2><p class="muted">One last chance: say the secret word out loud. A correct guess steals the win.</p>
+<div class="reveal mt-15" id="guessCard"></div>
+<button class="primary mt-14" id="showWord">SHOW THE WORD</button><div class="grid hidden mt-14" id="verdict"><button class="secondary" id="guessRight">✅<br>Guessed it</button><button class="secondary" id="guessWrong">❌<br>Wrong guess</button></div></section>
+
+<section id="results" class="hidden"><div class="center py-12"><div class="emoji-xl" id="resultEmoji">🏆</div><div class="step mt-12">ROUND RESULTS</div><div class="big" id="resultTitle"></div><p class="muted" id="resultSubtitle"></p></div><div class="card center"><div class="eyebrow">THE SECRET WORD WAS</div><div class="big mt-8" id="secretWord"></div><div class="muted" id="secretCategory"></div></div><div class="card row mt-12"><span class="muted" id="imposterLabel">Imposter</span><b class="wrap" id="imposterName"></b></div><div class="card mt-12"><div class="row"><b>Scoreboard</b><span class="muted small" id="scoreRound"></span></div><div class="mt-8" id="resultPlayers"></div></div><button class="primary mt-14" id="nextRound">PLAY NEXT ROUND ↻</button><button class="secondary mt-9" id="newGame">CHANGE GAME SETTINGS</button></section>
+<footer>IMPOSTER · Pass the phone. Trust no one.</footer>
+</main>
+</body></html>
