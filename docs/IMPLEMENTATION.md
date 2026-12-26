@@ -1,6 +1,6 @@
 # Imposter: Implementation
 
-Status: agreed 2026-12-26. Phases 1 and 2 done. What the game does and why lives in [PRD.md](PRD.md); requirement numbers (R1…) refer to it.
+Status: agreed 2026-12-26. All phases done. What the game does and why lives in [PRD.md](PRD.md); requirement numbers (R1…) refer to it.
 
 ## 1. Architecture
 A static site: HTML, CSS and native ES modules. No framework, no build step, no runtime or npm dependencies. Node's built-in test runner tests the logic.
@@ -82,10 +82,10 @@ Missing `version` means the current single-file game's format, which has the sam
 ## 4. Phases
 Each phase ends with a summary and your sign-off.
 0. **Docs:** this file and the PRD.
-1. **Restructure, no behaviour change (done 2026-12-26):** split into the layout above, add tests. `imposter_party_game.html` is kept out of the repo and deleted after the first push.
+1. **Restructure, no behaviour change (done 2026-12-26):** split into the layout above, add tests. The original `imposter_party_game.html` stays on the author's machine, outside the repo (decided 2026-12-26).
 2. **Fixes (done 2026-12-26):** R6 to R12, vote-button state, inline styles moved to CSS; docs updated in the same change.
-3. **GitHub:** git init, set commit email (GitHub noreply suggested, as the repo is public), commit, create the public repo `imposter-party-game`, push, enable Pages from `main` / root. You confirm before the push.
-4. **README:** what it is, how to run and test, links to these docs and the live URL.
+3. **GitHub (done 2026-12-26):** public repo `imposter-party-game`, commits use the GitHub noreply address, Pages from `main` / root. CI passed and the 26 browser checks passed against the live site. Not yet tried on a real phone.
+4. **README (done 2026-12-26):** what it is, how to run and test, links to these docs and the live URL.
 
 ## 5. Testing
 - `npm test` (runs `node --test`, Node 20 or later). No dependencies.
@@ -99,4 +99,4 @@ Each phase ends with a summary and your sign-off.
 - Manual checklist (each release): serve locally; play 3 players/1 Imposter and 8 players/2 Imposters; timer pause, +1 minute, time's up; innocent vote; Imposter vote with right and wrong guess; reload keeps settings and scores; Reset scores. Phase 2 adds: back button prompt, role hides after app switch, no double-tap zoom on a real iPhone.
 
 ## 6. Deployment
-GitHub Pages, deployed from branch `main`, folder `/` (no workflow needed). `.github/workflows/test.yml` only runs tests. The site lives at `https://<github-user>.github.io/imposter-party-game/`; all asset paths are relative so the sub-path works.
+GitHub Pages, deployed from branch `main`, folder `/` (no workflow needed). `.github/workflows/test.yml` only runs tests. The site lives at https://karansinghbisht011.github.io/imposter-party-game/; all asset paths are relative so the sub-path works.

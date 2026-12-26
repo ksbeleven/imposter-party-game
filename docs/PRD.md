@@ -1,6 +1,6 @@
 # Imposter: Product Requirements
 
-Status: agreed 2026-12-26. Phases 1 and 2 done. How it is built lives in [IMPLEMENTATION.md](IMPLEMENTATION.md).
+Status: agreed 2026-12-26. Released 2026-12-26. How it is built lives in [IMPLEMENTATION.md](IMPLEMENTATION.md).
 
 ## 1. Problem
 A group in one room wants a quick social deduction game with no cards, no accounts and no app install. One phone is passed around. Everyone but the Imposter sees a secret word. Players give clues, then vote out the person they think is the Imposter.
